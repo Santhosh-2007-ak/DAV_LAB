@@ -1,0 +1,4 @@
+Glucose - Mean: 138.5 Std Dev: 38.55805516478304
+BMI - Mean: 31.53056366203284 Std Dev: 7.628521733965418
+
+Plot saved: normal_curves.png

@@ -1,0 +1,43 @@
+UCI Diabetes Dataset Sample:
+   Glucose  BloodPressure  ...  Age  Outcome
+0      172             84  ...   44        0
+1      162            110  ...   24        1
+2       84             90  ...   32        0
+3      176             82  ...   79        1
+4      141            117  ...   78        1
+
+[5 rows x 8 columns]
+
+Pima Indians Diabetes Dataset Sample:
+   Glucose  BloodPressure  ...  Age  Outcome
+0      148             63  ...   41        0
+1      106             51  ...   41        0
+2       91            119  ...   25        0
+3      165             66  ...   68        1
+4      137             77  ...   40        0
+
+[5 rows x 8 columns]
+
+UCI Diabetes Dataset Statistics:
+                                Mean      Median  ...  Skewness  Kurtosis
+Glucose                   138.500000  139.500000  ... -0.118226 -1.181526
+BloodPressure              85.855000   84.000000  ... -0.023095 -1.224755
+SkinThickness              25.145000   25.000000  ...  0.029644 -1.188440
+Insulin                   144.170000  140.500000  ...  0.029486 -1.328459
+BMI                        31.530564   31.566358  ...  0.039817 -1.181503
+DiabetesPedigreeFunction    1.259421    1.250441  ...  0.037893 -1.268494
+Age                        51.740000   53.500000  ... -0.064992 -1.166232
+
+[7 rows x 7 columns]
+
+Pima Indians Diabetes Dataset Statistics:
+                                Mean      Median  ...  Skewness  Kurtosis
+Glucose                   131.545000  129.500000  ...  0.106782 -1.285913
+BloodPressure              84.945000   85.000000  ...  0.047582 -1.110628
+SkinThickness              24.115000   23.000000  ... -0.010441 -1.213883
+Insulin                   151.345000  148.000000  ... -0.050067 -1.202268
+BMI                        31.471780   32.100153  ... -0.061975 -1.270800
+DiabetesPedigreeFunction    1.271781    1.216471  ...  0.049013 -1.269378
+Age                        49.735000   49.000000  ... -0.032868 -1.218473
+
+[7 rows x 7 columns]

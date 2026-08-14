@@ -1,0 +1,3 @@
+Z-Statistic: 14.1208
+P-Value: 0.0000
+Reject the null hypothesis: The mean Glucose level is significantly different from 100.

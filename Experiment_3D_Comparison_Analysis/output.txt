@@ -1,0 +1,22 @@
+Comparison of Univariate Analysis Results:
+
+UCI Diabetes Dataset Statistics:
+                      Mean      Median  ...  Skewness  Kurtosis
+Glucose        138.500000  139.500000  ... -0.118226 -1.181526
+BloodPressure   85.855000   84.000000  ... -0.023095 -1.224755
+BMI             31.530564   31.566358  ...  0.039817 -1.181503
+Age             51.740000   53.500000  ... -0.064992 -1.166232
+
+[4 rows x 6 columns]
+
+Pima Indians Diabetes Dataset Statistics:
+                     Mean      Median  ...  Skewness  Kurtosis
+Glucose        131.54500  129.500000  ...  0.106782 -1.285913
+BloodPressure   84.94500   85.000000  ...  0.047582 -1.110628
+BMI             31.47178   32.100153  ... -0.061975 -1.270800
+Age             49.73500   49.000000  ... -0.032868 -1.218473
+
+[4 rows x 6 columns]
+
+Multiple Regression R² Scores: UCI - 0.0013, Pima - -0.2145
+Logistic Regression Accuracy: UCI - 95.0%, Pima - 90.0%

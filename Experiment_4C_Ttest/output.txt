@@ -1,0 +1,6 @@
+
+T-test Results:
+                T-statistic   P-value
+Glucose           1.798983  0.072779
+BloodPressure     0.441244  0.659276
+BMI               0.075438  0.939904

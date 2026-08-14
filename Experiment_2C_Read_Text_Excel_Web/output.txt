@@ -1,0 +1,24 @@
+Text (CSV) data:
+                App        Category  Rating  Reviews  Installs  Type  Price
+0     Photo Editor  ART_AND_DESIGN     4.1      159     10000  Free      0
+1    Coloring Book  ART_AND_DESIGN     3.9      967    500000  Free      0
+2  U Launcher Lite  ART_AND_DESIGN     4.7    87510   5000000  Free      0
+3           Sketch  ART_AND_DESIGN     4.5   215644  50000000  Free      0
+4       Pixel Draw  ART_AND_DESIGN     4.3      967    100000  Free      0
+
+Excel data:
+       Product  Price  Quantity
+0      Laptop   1000         5
+1  Smartphone    800         8
+2      Tablet    500        10
+3  Headphones    100        15
+
+Web data:
+     Country  Region
+0   Algeria  AFRICA
+1    Angola  AFRICA
+2     Benin  AFRICA
+3  Botswana  AFRICA
+4   Burkina  AFRICA
+
+Processed files saved: processed_text.csv, processed_excel.xlsx
